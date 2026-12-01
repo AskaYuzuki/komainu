@@ -155,3 +155,6 @@ URL：1ページ目 https://www.434-magazineworld.com/SHOP/357704/list.html ／2
 ## Canva(https://www.canva.com/ja_jp/magazine-covers/templates/)
 - 11/24：この作業環境からはサイトに入れなかった(Cloudflare の確認画面で止まる)。あすかさんのパソコンの Chrome で開いて見る必要がある。定例タスク「表紙の型の学習」に Canva を足すか、会話で Chrome を使って見る
 - 鹽竈 東参道(M001 Reader's Digest・案)：水色の地／白縁の写真を右に／上に黄色の大きなセリフの誌名＋神社名／セリフ(Bodoni)＋極太サンセリフの見出し／黄・赤の丸
+
+## 2026-12-01 Adobe Express から学んだ型
+- 新しい型なし(定例タスクで magazine・magazine/fashion のページ取得の許可が得られず、この回は Chrome にもつながらなかった。11/15 と同じ止まり方。あすかさんのパソコンの Chrome で開くか、許可を出せる回に見直す)

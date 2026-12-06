@@ -371,6 +371,25 @@
    "follow": "takayama_hie"
   },
   {
+   "id": "asukaniimasu-2",
+   "folder": "asukaniimasu",
+   "files": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg",
+    "06.jpg",
+    "07.jpg",
+    "08.jpg",
+    "09.jpg"
+   ],
+   "dir": "10g_asukaniimasu2",
+   "follow": "asukani_imasu_jinja",
+   "location": "飛鳥坐神社",
+   "note": "12/7 あすかさん：今日公開(12/7)。@asukani_imasu_jinja をタグ付け、位置情報は飛鳥坐神社。今日の予定だった分以降は1日ずつ後ろ倒し"
+  },
+  {
    "id": "hie-3",
    "folder": "hie_fuji",
    "files": [

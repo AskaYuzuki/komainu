@@ -367,7 +367,8 @@
     "10.jpg",
     "11.png"
    ],
-   "dir": "14_hie_kuruma"
+   "dir": "14_hie_kuruma",
+   "follow": "takayama_hie"
   },
   {
    "id": "hie-3",
@@ -387,7 +388,8 @@
     "12.jpg",
     "13.png"
    ],
-   "dir": "15_hie_fuji"
+   "dir": "15_hie_fuji",
+   "follow": "takayama_hie"
   },
   {
    "id": "hie-4",
@@ -408,7 +410,8 @@
     "13.jpg",
     "14.png"
    ],
-   "dir": "16_hie_musubi"
+   "dir": "16_hie_musubi",
+   "follow": "takayama_hie"
   },
   {
    "id": "hie-5",
@@ -428,7 +431,8 @@
     "12.jpg",
     "13.png"
    ],
-   "dir": "17_hie_tenman"
+   "dir": "17_hie_tenman",
+   "follow": "takayama_hie"
   },
   {
    "id": "chui-1",

@@ -946,9 +946,9 @@
 | C005 | C001-C024.jpg | https://template.canva.com/EAFiIyHs2uc/2/0/1131w-AXslOazBBrs.jpg | 見送り(11/28・地の余白が多い型) |
 | C006 | C001-C024.jpg | https://template.canva.com/EADkgAMNc5s/1/0/1131w-1zjYzg1UlS8.jpg | 見送り(11/28・地の余白に写真の窓) |
 | C007 | C001-C024.jpg | https://template.canva.com/EAD--oloUIw/1/0/1236w-m2w-jqQ4RQY.jpg | 見送り(12/2・色の枠で写真を囲む型) |
-| C008 | C001-C024.jpg | https://template.canva.com/EADlP_KHSuQ/1/0/1131w-agQSIJbl33o.jpg | 未使用 |
-| C009 | C001-C024.jpg | https://template.canva.com/EAGJrPtlgFM/1/0/1131w-UlofJzAOn3I.jpg | 未使用 |
-| C010 | C001-C024.jpg | https://template.canva.com/EAHJayiaM9Y/1/0/1131w-nyDji9lDj5M.jpg | 未使用 |
+| C008 | C001-C024.jpg | https://template.canva.com/EADlP_KHSuQ/1/0/1131w-agQSIJbl33o.jpg | 使用：飛鳥坐神社 白髭神社 asukaniimasu-2(12/7・A案) |
+| C009 | C001-C024.jpg | https://template.canva.com/EAGJrPtlgFM/1/0/1131w-UlofJzAOn3I.jpg | 見送り(12/7・写真全面＋上の誌名の型が続いたため) |
+| C010 | C001-C024.jpg | https://template.canva.com/EAHJayiaM9Y/1/0/1131w-nyDji9lDj5M.jpg | 見送り(12/7・写真全面＋上の誌名の型が続いたため) |
 | C011 | C001-C024.jpg | https://template.canva.com/EAD-4izWwhk/1/0/1236w-6IhLQ8qNBEI.jpg | 未使用 |
 | C012 | C001-C024.jpg | https://template.canva.com/EAD-sa3Ebs0/1/0/1236w-05PTEzY6hd4.jpg | 未使用 |
 | C013 | C001-C024.jpg | https://template.canva.com/EAE6dEuixMo/1/0/1236w-eRxA4t11nW4.jpg | 未使用 |
@@ -1193,9 +1193,9 @@
 | M008 | list.html | VICOTIRA201705 | https://image1.shopserve.jp/434-magazineworld.com/pic-labo/llimg/VICOTIRA201705.JPG?t=20180423034818 | 使用：等彌神社 tomi-1(11/28) |
 | M009 | list.html | VERANDA20181 | https://image1.shopserve.jp/434-magazineworld.com/pic-labo/llimg/VERANDA20181.JPG?t=20180425070623 | 使用：飛鳥坐神社 asukaniimasu-1(11/28) |
 | M010 | list.html | AR20185 | https://image1.shopserve.jp/434-magazineworld.com/pic-labo/llimg/AR20185.JPG?t=20180425072757 | 使用：葛木御歳神社 mitoshi-1(12/2) |
-| M011 | list.html | AD2018 | https://image1.shopserve.jp/434-magazineworld.com/pic-labo/llimg/AD2018.JPG?t=20180425073738 | 未使用 |
-| M012 | list.html | elle_decor2018 | https://image1.shopserve.jp/434-magazineworld.com/pic-labo/llimg/elle_decor2018.JPG?t=20180426000442 | 未使用 |
-| M013 | list.html | Vogue20255 | https://image1.shopserve.jp/434-magazineworld.com/pic-labo/llimg/Vogue20255.png?t=20250515081748 | 未使用 |
+| M011 | list.html | AD2018 | https://image1.shopserve.jp/434-magazineworld.com/pic-labo/llimg/AD2018.JPG?t=20180425073738 | 見送り(12/7・写真全面＋上の誌名の型が続いたため) |
+| M012 | list.html | elle_decor2018 | https://image1.shopserve.jp/434-magazineworld.com/pic-labo/llimg/elle_decor2018.JPG?t=20180426000442 | 見送り(12/7・写真全面＋上の誌名の型が続いたため) |
+| M013 | list.html | Vogue20255 | https://image1.shopserve.jp/434-magazineworld.com/pic-labo/llimg/Vogue20255.png?t=20250515081748 | 未使用(12/7 B案に使ったが不採用。あすかさん「型は別の回に使ってよい。切り抜きが甘いので、次は丁寧に切り抜く」) |
 | M014 | list.html | Cosmopolitan_2024 | https://image1.shopserve.jp/434-magazineworld.com/pic-labo/llimg/Cosmopolitan_2024.jpg?t=20240419074643 | 未使用 |
 | M015 | list.html | US_2018_8 | https://image1.shopserve.jp/434-magazineworld.com/pic-labo/llimg/US_2018_8.JPG?t=20180801103001 | 未使用 |
 | M016 | list.html | babybug241 | https://image1.shopserve.jp/434-magazineworld.com/pic-labo/llimg/babybug241.jpg?t=20240223111136 | 未使用 |

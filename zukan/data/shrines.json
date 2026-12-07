@@ -549,7 +549,8 @@
     ],
     "thumb": "images/thumbs/tsukubasan-2.jpg?v=eff7d65f"
    }
-  ]
+  ],
+  "noteLinks": []
  },
  {
   "id": "katori",
@@ -774,7 +775,8 @@
     },
     "thumb": "images/thumbs/katori-1.jpg?v=21eeba9f"
    }
-  ]
+  ],
+  "noteLinks": []
  },
  {
   "id": "togakushi",
@@ -935,6 +937,48 @@
       "zuroku": true
      }
     ]
+   }
+  ],
+  "noteLinks": [
+   {
+    "title": "戸隠・九頭龍社、正面から拝めない洞窟の本殿の謎",
+    "url": "https://note.com/cosmic_library/n/na2f7756e8d98",
+    "date": "2026-10-20"
+   },
+   {
+    "title": "戸隠神社奥社の杉並木は「生まれ直しの産道」だった",
+    "url": "https://note.com/cosmic_library/n/n59d09d28b65a",
+    "date": "2026-10-20"
+   },
+   {
+    "title": "戸隠奥社の「構え型」狛犬が封じた、古き神の影",
+    "url": "https://note.com/cosmic_library/n/n089d996cd978",
+    "date": "2026-10-25"
+   },
+   {
+    "title": "九頭龍社の神の正体は、天照の后だった!?",
+    "url": "https://note.com/cosmic_library/n/n94d0cba7aa31",
+    "date": "2026-10-28"
+   },
+   {
+    "title": "戸隠神社は150年前まで寺だった!? 削られた梵字の謎",
+    "url": "https://note.com/cosmic_library/n/n206a5879311b",
+    "date": "2026-10-21"
+   },
+   {
+    "title": "戸隠神社のおみくじに、なぜ別の神様のお名前が!?",
+    "url": "https://note.com/cosmic_library/n/n13a13d76d996",
+    "date": "2026-10-22"
+   },
+   {
+    "title": "戸隠神社・宝光社、廃仏毀釈が生んだ総漆塗りの舞台",
+    "url": "https://note.com/cosmic_library/n/n33e7af0e44bf",
+    "date": "2026-10-23"
+   },
+   {
+    "title": "戸隠神社・宝光社の「鏡餅の額」、飢饉の年に何が？",
+    "url": "https://note.com/cosmic_library/n/nade0da10d6fa",
+    "date": "2026-10-24"
    }
   ]
  },
@@ -1146,6 +1190,28 @@
      }
     ],
     "thumb": "images/thumbs/chusha-1.jpg?v=e812287f"
+   }
+  ],
+  "noteLinks": [
+   {
+    "title": "戸隠神社は150年前まで寺だった!? 削られた梵字の謎",
+    "url": "https://note.com/cosmic_library/n/n206a5879311b",
+    "date": "2026-10-21"
+   },
+   {
+    "title": "戸隠神社のおみくじに、なぜ別の神様のお名前が!?",
+    "url": "https://note.com/cosmic_library/n/n13a13d76d996",
+    "date": "2026-10-22"
+   },
+   {
+    "title": "戸隠神社・宝光社、廃仏毀釈が生んだ総漆塗りの舞台",
+    "url": "https://note.com/cosmic_library/n/n33e7af0e44bf",
+    "date": "2026-10-23"
+   },
+   {
+    "title": "戸隠神社・宝光社の「鏡餅の額」、飢饉の年に何が？",
+    "url": "https://note.com/cosmic_library/n/nade0da10d6fa",
+    "date": "2026-10-24"
    }
   ]
  },
@@ -1436,6 +1502,18 @@
     ],
     "thumb": "images/thumbs/hotaka-2.jpg?v=0f3a72b1"
    }
+  ],
+  "noteLinks": [
+   {
+    "title": "穂高神社の狛犬は、左右で別の獣だった!?",
+    "url": "https://note.com/cosmic_library/n/n20446ee45302",
+    "date": "2026-10-30"
+   },
+   {
+    "title": "穂高神社の狛犬の角をえぐったのは誰か？",
+    "url": "https://note.com/cosmic_library/n/naf2f1e526353",
+    "date": "2026-10-31"
+   }
   ]
  },
  {
@@ -1709,6 +1787,63 @@
     },
     "thumb": "images/thumbs/suwa-1.jpg?v=da30c0cf"
    }
+  ],
+  "noteLinks": [
+   {
+    "title": "諏訪大社前宮、神職が祈りを捧げる「女神の墓」",
+    "url": "https://note.com/cosmic_library/n/n81cb035f77e2",
+    "date": "2026-11-07"
+   },
+   {
+    "title": "諏訪大社・御頭祭「柱に縛られた子ども」伝説の真相",
+    "url": "https://note.com/cosmic_library/n/nd27e1fc9c198",
+    "date": "2026-11-10"
+   },
+   {
+    "title": "諏訪大社の秘器「薙鎌」、魔を薙ぎ払う鎌の正体",
+    "url": "https://note.com/cosmic_library/n/nacba6f076f49",
+    "date": "2026-11-04"
+   },
+   {
+    "title": "肉食禁止の時代の免罪符、諏訪大社の「鹿食免」",
+    "url": "https://note.com/cosmic_library/n/n2c0565aa1160",
+    "date": "2026-11-08"
+   },
+   {
+    "title": "諏訪大社の謎の女神「ソソウ神」と現人神の誕生",
+    "url": "https://note.com/cosmic_library/n/nae9c48f0c38d",
+    "date": "2026-11-09"
+   },
+   {
+    "title": "諏訪大社の境内にあるのに、境内図に載っていない謎の神社",
+    "url": "https://note.com/cosmic_library/n/n4d68974a1fa2",
+    "date": "2026-11-11"
+   },
+   {
+    "title": "諏訪大社の生き神様・大祝は、15歳で神の座を降りた",
+    "url": "https://note.com/cosmic_library/n/n67125f961710",
+    "date": "2026-11-12"
+   },
+   {
+    "title": "武田家を滅ぼした、諏訪の神器「サナギ鈴」の呪縛",
+    "url": "https://note.com/cosmic_library/n/n5efb61f8fe07",
+    "date": "2026-11-13"
+   },
+   {
+    "title": "霧ヶ峯のすすき野原は、諏訪大社の神の大宴会場だった",
+    "url": "https://note.com/cosmic_library/n/nbc5d27efa99c",
+    "date": "2026-11-15"
+   },
+   {
+    "title": "諏訪大社の神の母は「翡翠の女王」だった!?",
+    "url": "https://note.com/cosmic_library/n/n635d22d454c9",
+    "date": "2026-11-18"
+   },
+   {
+    "title": "故郷から遠く離れた諏訪の地で祀られることになった女神の謎",
+    "url": "https://note.com/cosmic_library/n/nf9aa4f5362f1",
+    "date": "2026-11-18"
+   }
   ]
  },
  {
@@ -1955,6 +2090,68 @@
     ],
     "thumb": "images/thumbs/honmiya-1.jpg?v=676e02ce"
    }
+  ],
+  "noteLinks": [
+   {
+    "title": "本殿なき諏訪大社上社、守屋山へ続く祈りの線",
+    "url": "https://note.com/cosmic_library/n/nc9fd656d2a81",
+    "date": "2026-11-05"
+   },
+   {
+    "title": "明智光秀に降りた神？諏訪大社上社焼き討ちの因縁",
+    "url": "https://note.com/cosmic_library/n/nbeb9b3a1248e",
+    "date": "2026-11-06"
+   },
+   {
+    "title": "上社と下社、諏訪大社に隠された対立の歴史",
+    "url": "https://note.com/cosmic_library/n/nce8e24d94c3f",
+    "date": "2026-11-14"
+   },
+   {
+    "title": "諏訪大社の秘器「薙鎌」、魔を薙ぎ払う鎌の正体",
+    "url": "https://note.com/cosmic_library/n/nacba6f076f49",
+    "date": "2026-11-04"
+   },
+   {
+    "title": "肉食禁止の時代の免罪符、諏訪大社の「鹿食免」",
+    "url": "https://note.com/cosmic_library/n/n2c0565aa1160",
+    "date": "2026-11-08"
+   },
+   {
+    "title": "諏訪大社の謎の女神「ソソウ神」と現人神の誕生",
+    "url": "https://note.com/cosmic_library/n/nae9c48f0c38d",
+    "date": "2026-11-09"
+   },
+   {
+    "title": "諏訪大社の境内にあるのに、境内図に載っていない謎の神社",
+    "url": "https://note.com/cosmic_library/n/n4d68974a1fa2",
+    "date": "2026-11-11"
+   },
+   {
+    "title": "諏訪大社の生き神様・大祝は、15歳で神の座を降りた",
+    "url": "https://note.com/cosmic_library/n/n67125f961710",
+    "date": "2026-11-12"
+   },
+   {
+    "title": "武田家を滅ぼした、諏訪の神器「サナギ鈴」の呪縛",
+    "url": "https://note.com/cosmic_library/n/n5efb61f8fe07",
+    "date": "2026-11-13"
+   },
+   {
+    "title": "霧ヶ峯のすすき野原は、諏訪大社の神の大宴会場だった",
+    "url": "https://note.com/cosmic_library/n/nbc5d27efa99c",
+    "date": "2026-11-15"
+   },
+   {
+    "title": "諏訪大社の神の母は「翡翠の女王」だった!?",
+    "url": "https://note.com/cosmic_library/n/n635d22d454c9",
+    "date": "2026-11-18"
+   },
+   {
+    "title": "故郷から遠く離れた諏訪の地で祀られることになった女神の謎",
+    "url": "https://note.com/cosmic_library/n/nf9aa4f5362f1",
+    "date": "2026-11-18"
+   }
   ]
  },
  {
@@ -2152,7 +2349,8 @@
     ],
     "thumb": "images/thumbs/moriya-1.jpg?v=6753dea0"
    }
-  ]
+  ],
+  "noteLinks": []
  },
  {
   "id": "suwa-harumiya",
@@ -2365,6 +2563,63 @@
      }
     ],
     "thumb": "images/thumbs/harumiya-1.jpg?v=fdd07f4d"
+   }
+  ],
+  "noteLinks": [
+   {
+    "title": "諏訪大社下社春宮に眠る、謎のストーンサークル",
+    "url": "https://note.com/cosmic_library/n/na44ed5622b88",
+    "date": "2026-11-16"
+   },
+   {
+    "title": "上社と下社、諏訪大社に隠された対立の歴史",
+    "url": "https://note.com/cosmic_library/n/nce8e24d94c3f",
+    "date": "2026-11-14"
+   },
+   {
+    "title": "諏訪大社の秘器「薙鎌」、魔を薙ぎ払う鎌の正体",
+    "url": "https://note.com/cosmic_library/n/nacba6f076f49",
+    "date": "2026-11-04"
+   },
+   {
+    "title": "肉食禁止の時代の免罪符、諏訪大社の「鹿食免」",
+    "url": "https://note.com/cosmic_library/n/n2c0565aa1160",
+    "date": "2026-11-08"
+   },
+   {
+    "title": "諏訪大社の謎の女神「ソソウ神」と現人神の誕生",
+    "url": "https://note.com/cosmic_library/n/nae9c48f0c38d",
+    "date": "2026-11-09"
+   },
+   {
+    "title": "諏訪大社の境内にあるのに、境内図に載っていない謎の神社",
+    "url": "https://note.com/cosmic_library/n/n4d68974a1fa2",
+    "date": "2026-11-11"
+   },
+   {
+    "title": "諏訪大社の生き神様・大祝は、15歳で神の座を降りた",
+    "url": "https://note.com/cosmic_library/n/n67125f961710",
+    "date": "2026-11-12"
+   },
+   {
+    "title": "武田家を滅ぼした、諏訪の神器「サナギ鈴」の呪縛",
+    "url": "https://note.com/cosmic_library/n/n5efb61f8fe07",
+    "date": "2026-11-13"
+   },
+   {
+    "title": "霧ヶ峯のすすき野原は、諏訪大社の神の大宴会場だった",
+    "url": "https://note.com/cosmic_library/n/nbc5d27efa99c",
+    "date": "2026-11-15"
+   },
+   {
+    "title": "諏訪大社の神の母は「翡翠の女王」だった!?",
+    "url": "https://note.com/cosmic_library/n/n635d22d454c9",
+    "date": "2026-11-18"
+   },
+   {
+    "title": "故郷から遠く離れた諏訪の地で祀られることになった女神の謎",
+    "url": "https://note.com/cosmic_library/n/nf9aa4f5362f1",
+    "date": "2026-11-18"
    }
   ]
  },
@@ -2747,7 +3002,8 @@
     },
     "thumb": "images/thumbs/nogi-2.jpg?v=58ea1d38"
    }
-  ]
+  ],
+  "noteLinks": []
  },
  {
   "id": "kono",
@@ -2926,7 +3182,8 @@
     },
     "thumb": "images/thumbs/kono-1.jpg?v=467e112f"
    }
-  ]
+  ],
+  "noteLinks": []
  },
  {
   "id": "susa",
@@ -3086,7 +3343,8 @@
     "factBasis": {},
     "thumb": "images/thumbs/susa-1.jpg?v=12b50e71"
    }
-  ]
+  ],
+  "noteLinks": []
  },
  {
   "id": "izanagi",
@@ -3257,6 +3515,13 @@
     },
     "thumb": "images/thumbs/izanagi-1.jpg?v=5793f0e5"
    }
+  ],
+  "noteLinks": [
+   {
+    "title": "伊弉諾神宮のレイライン、検証したらズレていた!?",
+    "url": "https://note.com/cosmic_library/n/n367162c94481",
+    "date": "2026-12-01"
+   }
   ]
  },
  {
@@ -3423,7 +3688,8 @@
     "factBasis": {},
     "thumb": "images/thumbs/kunozan-1.jpg?v=d2c09d25"
    }
-  ]
+  ],
+  "noteLinks": []
  },
  {
   "id": "kinkengu",
@@ -3628,7 +3894,8 @@
     "factBasis": {},
     "thumb": "images/thumbs/kinkengu-2.jpg?v=17e29d53"
    }
-  ]
+  ],
+  "noteLinks": []
  },
  {
   "id": "asuka",
@@ -3772,7 +4039,8 @@
     "factBasis": {},
     "thumb": "images/thumbs/asuka-1.jpg?v=b539e7dd"
    }
-  ]
+  ],
+  "noteLinks": []
  },
  {
   "id": "hayatama",
@@ -3909,7 +4177,8 @@
     "factBasis": {},
     "thumb": "images/thumbs/hayatama-1.jpg?v=c10974bf"
    }
-  ]
+  ],
+  "noteLinks": []
  },
  {
   "id": "hongu",
@@ -4041,7 +4310,8 @@
     "factBasis": {},
     "thumb": "images/thumbs/hongu-1.jpg?v=1e513a8b"
    }
-  ]
+  ],
+  "noteLinks": []
  },
  {
   "id": "nachi",
@@ -4182,7 +4452,8 @@
     "factBasis": {},
     "thumb": "images/thumbs/nachi-1.jpg?v=ee343177"
    }
-  ]
+  ],
+  "noteLinks": []
  },
  {
   "id": "kounouchi",
@@ -4352,7 +4623,8 @@
     "factBasis": {},
     "thumb": "images/thumbs/kounouchi-1.jpg?v=9b65459a"
    }
-  ]
+  ],
+  "noteLinks": []
  },
  {
   "id": "tamaki",
@@ -4494,7 +4766,8 @@
     "factBasis": {},
     "thumb": "images/thumbs/tamaki-1.jpg?v=61adeaf9"
    }
-  ]
+  ],
+  "noteLinks": []
  },
  {
   "id": "shiogama",
@@ -5444,7 +5717,8 @@
     ],
     "thumb": "images/thumbs/shiogama-7.jpg?v=ea485ebf"
    }
-  ]
+  ],
+  "noteLinks": []
  },
  {
   "id": "shiwahiko",
@@ -5719,7 +5993,8 @@
     ],
     "thumb": "images/thumbs/shiwahiko-2.jpg?v=5a18dbf2"
    }
-  ]
+  ],
+  "noteLinks": []
  },
  {
   "id": "omika",
@@ -5873,7 +6148,8 @@
     },
     "thumb": "images/thumbs/omika-1.jpg?v=3e182b2b"
    }
-  ]
+  ],
+  "noteLinks": []
  },
  {
   "id": "mitsumine",
@@ -6345,7 +6621,8 @@
     "factBasis": {},
     "thumb": "images/thumbs/mitsumine-6.jpg?v=bd11d6f3"
    }
-  ]
+  ],
+  "noteLinks": []
  },
  {
   "id": "wara",
@@ -6494,6 +6771,13 @@
      "year": "site"
     },
     "thumb": "images/thumbs/wara-1.jpg?v=85fafac1"
+   }
+  ],
+  "noteLinks": [
+   {
+    "title": "岐阜・戸隠神社に落ちた、天岩戸の欠片の謎",
+    "url": "https://note.com/cosmic_library/n/nbc6f5a43eaa7",
+    "date": "2026-11-22"
    }
   ]
  },
@@ -7073,6 +7357,13 @@
     ],
     "factBasis": {},
     "thumb": "images/thumbs/minashi-5.jpg?v=c2ba5ef9"
+   }
+  ],
+  "noteLinks": [
+   {
+    "title": "水無神社の狛犬は、なぜ「山犬」なのか",
+    "url": "https://note.com/cosmic_library/n/n26751118dab4",
+    "date": "2026-11-21"
    }
   ]
  },
@@ -7710,6 +8001,13 @@
     "factBasis": {},
     "thumb": "images/thumbs/hie-5.jpg?v=8301333c"
    }
+  ],
+  "noteLinks": [
+   {
+    "title": "日枝神社のいちばん古い狛犬は、旧本殿を守っていた!?",
+    "url": "https://note.com/cosmic_library/n/nc08c257f75c5",
+    "date": "2026-11-23"
+   }
   ]
  },
  {
@@ -7965,6 +8263,13 @@
     "factBasis": {},
     "thumb": "images/thumbs/chui-2.jpg?v=dddab7c9"
    }
+  ],
+  "noteLinks": [
+   {
+    "title": "白山中居神社に、磐長姫と瓊瓊杵尊が並ぶ謎",
+    "url": "https://note.com/cosmic_library/n/nb36b06409481",
+    "date": "2026-11-25"
+   }
   ]
  },
  {
@@ -8121,6 +8426,13 @@
      "year": "site"
     },
     "thumb": "images/thumbs/ena-1.jpg?v=4c5cb1ad"
+   }
+  ],
+  "noteLinks": [
+   {
+    "title": "恵那神社の胞衣に隠された、アマテル誕生の暗号",
+    "url": "https://note.com/cosmic_library/n/n1f4d9e7bcc70",
+    "date": "2026-11-26"
    }
   ]
  },
@@ -8289,7 +8601,8 @@
     },
     "thumb": "images/thumbs/masumida-1.jpg?v=407cdb35"
    }
-  ]
+  ],
+  "noteLinks": []
  },
  {
   "id": "nangu",
@@ -8464,6 +8777,13 @@
     "interviewBy": "禰宜さん",
     "thumb": "images/thumbs/nangu-1.jpg?v=1bb9e072"
    }
+  ],
+  "noteLinks": [
+   {
+    "title": "鉄はホツマツタヱの神話の世界から来た!? 南宮大社と金山彦命の謎",
+    "url": "https://note.com/cosmic_library/n/n9ad0c3672ffb",
+    "date": "2026-11-28"
+   }
   ]
  },
  {
@@ -8587,6 +8907,13 @@
     "factBasis": {},
     "extra": true,
     "thumb": "images/thumbs/ibukiyama-1.jpg?v=38abca0a"
+   }
+  ],
+  "noteLinks": [
+   {
+    "title": "伊吹山の白猪は、ヤマトタケルを救おうとした神だった!?",
+    "url": "https://note.com/cosmic_library/n/n3b7101941678",
+    "date": "2026-11-27"
    }
   ]
  },
@@ -8869,7 +9196,8 @@
     },
     "thumb": "images/thumbs/ibuki-2.jpg?v=2c296702"
    }
-  ]
+  ],
+  "noteLinks": []
  },
  {
   "id": "sakaki",
@@ -8984,7 +9312,8 @@
     ],
     "thumb": "images/thumbs/sakaki-1.jpg?v=ed865727"
    }
-  ]
+  ],
+  "noteLinks": []
  },
  {
   "id": "tenso",
@@ -9267,7 +9596,8 @@
     },
     "thumb": "images/thumbs/tenso-2.jpg?v=1451213f"
    }
-  ]
+  ],
+  "noteLinks": []
  },
  {
   "id": "koganeyama",
@@ -9584,7 +9914,8 @@
     ],
     "thumb": "images/thumbs/koganeyama-3.jpg?v=e6d7fe75"
    }
-  ]
+  ],
+  "noteLinks": []
  },
  {
   "id": "tsuriishi",
@@ -9724,7 +10055,8 @@
     ],
     "thumb": "images/thumbs/tsuriishi-1.jpg?v=d0f17749"
    }
-  ]
+  ],
+  "noteLinks": []
  },
  {
   "id": "muraya",
@@ -9870,7 +10202,8 @@
     ],
     "thumb": "images/thumbs/muraya-1.jpg?v=40085db4"
    }
-  ]
+  ],
+  "noteLinks": []
  },
  {
   "id": "sarumaru",
@@ -10045,7 +10378,8 @@
     ],
     "thumb": "images/thumbs/sarumaru-1.jpg?v=883361ab"
    }
-  ]
+  ],
+  "noteLinks": []
  },
  {
   "id": "tomi",
@@ -10172,7 +10506,8 @@
     ],
     "thumb": "images/thumbs/tomi-1.jpg?v=7318643f"
    }
-  ]
+  ],
+  "noteLinks": []
  },
  {
   "id": "asukaniimasu",
@@ -10360,6 +10695,23 @@
     ],
     "thumb": "images/thumbs/asukaniimasu-2.jpg?v=51f73499"
    }
+  ],
+  "noteLinks": [
+   {
+    "title": "氏子がいない神社、飛鳥坐神社を88代守る一族の謎",
+    "url": "https://note.com/cosmic_library/n/n2ad588769d15",
+    "date": "2026-12-05"
+   },
+   {
+    "title": "天照大神は飛鳥にいた!? 元伊勢・飛鳥社の謎",
+    "url": "https://note.com/cosmic_library/n/nd374dc678cf6",
+    "date": "2026-12-06"
+   },
+   {
+    "title": "燃やされるはずだった社殿は、なぜ飛鳥に来たのか",
+    "url": "https://note.com/cosmic_library/n/n539a178c7cfb",
+    "date": "2026-12-07"
+   }
   ]
  },
  {
@@ -10487,6 +10839,7 @@
     ],
     "thumb": "images/thumbs/mitoshi-1.jpg?v=3ac8194d"
    }
-  ]
+  ],
+  "noteLinks": []
  }
 ]

@@ -577,6 +577,13 @@
           (it.side ? '<span class="side">' + esc(it.side) + '</span>' : '') + '</button>';
       }).join('') + '</div></section>';
     }
+    var notes = (s.noteLinks || []).filter(function (n) { return n && has(n.url); });
+    if (notes.length) {
+      html += '<section class="section"><h3 class="h3">noteの記事　' + notes.length + '本</h3><ul class="note-links">' + notes.map(function (n) {
+        return '<li><a href="' + esc(n.url) + '" target="_blank" rel="noopener">' + ICON.note + '<span class="t">' + esc(n.title || 'noteの記事') + '</span>' +
+          (n.date ? '<span class="d">' + esc(n.date.replace(/-/g, '.')) + '</span>' : '') + '</a></li>';
+      }).join('') + '</ul><p class="note-more"><a href="https://note.com/cosmic_library" target="_blank" rel="noopener">弓月明日香のnoteをもっと読む</a></p></section>';
+    }
     var links = '';
     if (has(s.noteUrl)) links += '<a class="btn" href="' + esc(s.noteUrl) + '" target="_blank" rel="noopener">' + ICON.note + 'noteの参拝記を読む</a>';
     if (s.lat != null && s.lng != null) links += '<button class="btn" type="button" data-showmap="' + esc(s.id) + '">' + ICON.map + '地図で見る</button>';

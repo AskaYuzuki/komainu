@@ -577,19 +577,23 @@
           (it.side ? '<span class="side">' + esc(it.side) + '</span>' : '') + '</button>';
       }).join('') + '</div></section>';
     }
-    var notes = (s.noteLinks || []).filter(function (n) { return n && has(n.url); });
-    if (notes.length) {
-      html += '<section class="section"><h3 class="h3">noteの記事　' + notes.length + '本</h3><ul class="note-links">' + notes.map(function (n) {
-        return '<li><a href="' + esc(n.url) + '" target="_blank" rel="noopener">' + ICON.note + '<span class="t">' + esc(n.title || 'noteの記事') + '</span>' +
-          (n.date ? '<span class="d">' + esc(n.date.replace(/-/g, '.')) + '</span>' : '') + '</a></li>';
-      }).join('') + '</ul><p class="note-more"><a href="https://note.com/cosmic_library" target="_blank" rel="noopener">弓月明日香のnoteをもっと読む</a></p></section>';
-    }
+    html += noteSection(s.noteLinks);
     var links = '';
     if (has(s.noteUrl)) links += '<a class="btn" href="' + esc(s.noteUrl) + '" target="_blank" rel="noopener">' + ICON.note + 'noteの参拝記を読む</a>';
     if (s.lat != null && s.lng != null) links += '<button class="btn" type="button" data-showmap="' + esc(s.id) + '">' + ICON.map + '地図で見る</button>';
     if (links) html += '<section class="section"><div class="cta-row">' + links + '</div></section>';
     v.innerHTML = html + '</div>';
     v._art = all;
+  }
+
+  // 12/8 あすかさん：弓月明日香の note の記事へのリンク。神社の頁にも、1対ごとの頁にも出す
+  function noteSection(list) {
+    var seen = {}, notes = (list || []).filter(function (n) { if (!n || !has(n.url) || seen[n.url]) return false; seen[n.url] = 1; return true; });
+    if (!notes.length) return '';
+    return '<section class="section"><h3 class="h3">noteの記事　' + notes.length + '本</h3><ul class="note-links">' + notes.map(function (n) {
+      return '<li><a href="' + esc(n.url) + '" target="_blank" rel="noopener">' + ICON.note + '<span class="t">' + esc(n.title || 'noteの記事') + '</span>' +
+        (n.date ? '<span class="d">' + esc(n.date.replace(/-/g, '.')) + '</span>' : '') + '</a></li>';
+    }).join('') + '</ul><p class="note-more"><a href="https://note.com/cosmic_library" target="_blank" rel="noopener">弓月明日香のnoteをもっと読む</a></p></section>';
   }
 
   /* ---------- 狛犬の頁 ---------- */
@@ -696,6 +700,7 @@
       (tags ? '<section class="section"><div class="tags">' + tags + '</div></section>' : '') +
       (has(k.asukaNote) ? '<section class="section"><h3 class="h3">明日香の感想</h3><div class="note-box">' + esc(k.asukaNote) + '</div></section>' : '') +
       (hist ? '<section class="section"><h3 class="h3">来歴</h3>' + hist + '</section>' : '') +
+      noteSection((k.noteLinks || []).concat(s.noteLinks || [])) +   // 対だけの記事(k.noteLinks)があれば先に出す
       recSection +
       '<section class="section comments" data-social-c hidden></section>' +
       '<section class="section"><div class="cta-row">' + ig + acct + '</div>' +

@@ -28,7 +28,7 @@ fetch('stories.json?'+Date.now()).then(function(r){return r.json()}).then(functi
   '<div class="row"><div class="k">② メンション(@スタンプ)</div><div class="v">'+esc(s.mention)+'</div><button data-c="'+esc(s.mention.replace(/^@/,''))+'">名前をコピー</button></div>'+
   '<div class="row"><div class="k">③ 位置情報(場所スタンプ)</div><div class="v">'+esc(s.location)+'</div><button data-c="'+esc(s.location)+'">場所の名前をコピー</button></div>'+
   (s.feed?'<div class="row"><a class="btn" href="'+esc(s.feed)+'" target="_blank" rel="noopener">その日のInstagram投稿</a></div>':'')+
-  '<ol class="steps"><li>画像を保存して、Instagram のストーリーズで選ぶ</li><li>スタンプから「リンク」「メンション」「場所」を足す(リンクのスタンプは「▲ リンクから記事へ」の上のあいたところへ)</li></ol></section>';
+  '<ol class="steps"><li>画像を保存して、Instagram のストーリーズで選ぶ</li><li>スタンプから「リンク」「メンション」「場所」を足す(リンクのスタンプは白い枠の下のあいたところへ)</li></ol></section>';
  }).join('')||'<p>まだありません。</p>';
  document.querySelectorAll('[data-c]').forEach(function(b){b.onclick=function(){copy(b.getAttribute('data-c'),b)}});
 }).catch(function(){document.getElementById('m').textContent='読み込めませんでした。'});

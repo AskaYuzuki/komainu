@@ -579,7 +579,7 @@
     }
     html += noteSection(s.noteLinks);
     var links = '';
-    if (has(s.noteUrl)) links += '<a class="btn" href="' + esc(s.noteUrl) + '" target="_blank" rel="noopener">' + ICON.note + 'noteの参拝記を読む</a>';
+    if (has(s.noteUrl)) links += '<a class="btn" href="' + esc(s.noteUrl) + '" target="_blank" rel="noopener">' + ICON.note + 'Noteの参拝記を読む</a>';
     if (s.lat != null && s.lng != null) links += '<button class="btn" type="button" data-showmap="' + esc(s.id) + '">' + ICON.map + '地図で見る</button>';
     if (links) html += '<section class="section"><div class="cta-row">' + links + '</div></section>';
     v.innerHTML = html + '</div>';
@@ -591,9 +591,9 @@
     var seen = {}, notes = (list || []).filter(function (n) { if (!n || !has(n.url) || seen[n.url]) return false; seen[n.url] = 1; return true; });
     if (!notes.length) return '';
     return '<section class="section"><h3 class="h3">noteの記事　' + notes.length + '本</h3><ul class="note-links">' + notes.map(function (n) {
-      return '<li><a href="' + esc(n.url) + '" target="_blank" rel="noopener">' + ICON.note + '<span class="t">' + esc(n.title || 'noteの記事') + '</span>' +
+      return '<li><a href="' + esc(n.url) + '" target="_blank" rel="noopener">' + ICON.note + '<span class="t">' + esc(n.title || 'Noteの記事') + '</span>' +
         (n.date ? '<span class="d">' + esc(n.date.replace(/-/g, '.')) + '</span>' : '') + '</a></li>';
-    }).join('') + '</ul><p class="note-more"><a href="https://note.com/cosmic_library" target="_blank" rel="noopener">弓月明日香のnoteをもっと読む</a></p></section>';
+    }).join('') + '</ul><p class="note-more"><a href="https://note.com/cosmic_library" target="_blank" rel="noopener">弓月明日香のNoteをもっと読む</a></p></section>';
   }
 
   /* ---------- 狛犬の頁 ---------- */

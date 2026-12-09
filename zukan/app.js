@@ -590,7 +590,7 @@
   function noteSection(list) {
     var seen = {}, notes = (list || []).filter(function (n) { if (!n || !has(n.url) || seen[n.url]) return false; seen[n.url] = 1; return true; });
     if (!notes.length) return '';
-    return '<section class="section"><h3 class="h3">noteの記事　' + notes.length + '本</h3><ul class="note-links">' + notes.map(function (n) {
+    return '<section class="section"><h3 class="h3">Noteの記事　' + notes.length + '本</h3><ul class="note-links">' + notes.map(function (n) {
       return '<li><a href="' + esc(n.url) + '" target="_blank" rel="noopener">' + ICON.note + '<span class="t">' + esc(n.title || 'Noteの記事') + '</span>' +
         (n.date ? '<span class="d">' + esc(n.date.replace(/-/g, '.')) + '</span>' : '') + '</a></li>';
     }).join('') + '</ul><p class="note-more"><a href="https://note.com/cosmic_library" target="_blank" rel="noopener">弓月明日香のNoteをもっと読む</a></p></section>';

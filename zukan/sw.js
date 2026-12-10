@@ -1,7 +1,7 @@
 /* 狛犬図鑑 service worker
    アプリ本体は先に保存。data/ は新しいものを優先（通信できないときは保存分）。
    写真と地図タイルは見たものから保存する。データを差し替えたら CACHE の番号を上げる。 */
-var CACHE = 'komainu-v150';
+var CACHE = 'komainu-v151';
 var CORE = [
   './', 'index.html', 'style.css', 'app.js', 'maplibre-gl.css', 'manifest.webmanifest',
   'data/site.json', 'data/taxonomy.json', 'data/shrines.json',
@@ -18,7 +18,9 @@ self.addEventListener('activate', function (e) {
 });
 
 function networkFirst(req) {
-  return fetch(req).then(function (res) {
+  // 12/10 PC で表紙の差し替えが出なかった：ブラウザの保存(最大10分)を使わず、毎回サーバーに確かめる
+  var p = (req.mode === 'navigate' || new URL(req.url).origin !== location.origin) ? fetch(req) : fetch(req.url, { cache: 'no-cache', credentials: 'same-origin' });
+  return p.then(function (res) {
     if (res && res.ok) { var copy = res.clone(); caches.open(CACHE).then(function (c) { c.put(req, copy); }); }
     return res;
   }).catch(function () { return caches.match(req, { ignoreSearch: true }); });

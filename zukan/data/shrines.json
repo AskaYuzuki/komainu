@@ -10841,5 +10841,291 @@
    }
   ],
   "noteLinks": []
+ },
+ {
+  "id": "fujihongu",
+  "name": "富士山本宮浅間大社",
+  "kana": "ふじさんほんぐうせんげんたいしゃ",
+  "prefecture": "静岡県",
+  "city": "富士宮市",
+  "lat": 35.2228,
+  "lng": 138.6108,
+  "geoApprox": true,
+  "visited": "",
+  "noteUrl": "",
+  "noteLinks": [],
+  "komainu": [
+   {
+    "id": "fujihongu-1",
+    "no": 1,
+    "label": "石鳥居前・左右",
+    "animal": "komainu",
+    "pos": null,
+    "regionalTypes": [],
+    "pose": "osuwari",
+    "material": "stone",
+    "sculptor": "",
+    "sculptorId": "",
+    "year": {
+     "wareki": "大正7年5月",
+     "seireki": 1918
+    },
+    "donor": "",
+    "history": "",
+    "sources": [],
+    "asukaNote": "「わふっ♡」とした感じの、口の大きくてファニーフェイスな狛犬。鼻から口元にかけてに丸みがあってかわいらしい。\n吽形は鞠を抱えており、阿形は子どもがじゃれていました。\n\nそれにしても、晴れたり曇ったり、目まぐるしく天気の変わる日で、拝殿を撮影しているときの雲が神がかっていた。ものすごく神様の気配が近かった覚えがあります。\n\n境内の湧玉池のほとりに鎮座する水屋神社前の水汲み場で「富士山御霊水」を汲むことができるのだが、この水が本当にまろやかで冷たくて美味しかったです。",
+    "instagramUrl": "",
+    "photos": [
+     {
+      "src": "images/fujihongu-1-01.jpg?v=7f5a0ece",
+      "kind": "art",
+      "title": "富士山本宮浅間大社",
+      "side": "阿",
+      "cover": true,
+      "icon": true
+     },
+     {
+      "src": "images/fujihongu-1-02.jpg?v=48679f1a",
+      "kind": "art",
+      "title": "富士山本宮浅間大社",
+      "side": "吽"
+     },
+     {
+      "src": "images/fujihongu-1-03.jpg?v=d6ec592b",
+      "kind": "record",
+      "caption": "拝殿"
+     }
+    ],
+    "lore": [
+     {
+      "text": "石鳥居の前の左右にいる、石造りの大きな1対です。口を閉じた吽形は前脚で鞠を押さえ、口を開けた阿形は前脚のあいだで子獅子がじゃれついています。どちらも顔のまわりに渦巻きの巻き毛を彫り、尾は体に沿って台座の上を流れています。",
+      "basis": "site",
+      "refs": []
+     },
+     {
+      "text": "狛犬の図鑑『狛犬千万無量 全国狛犬図鑑 静岡県』は、この1対を「江戸尾流れ」に分けています。1918年(大正7年)5月の建立で、高さは1m以上ありそうな大きな狛犬だと書き、江戸の石工がこの地に呼ばれて彫り上げたのかもしれない、と述べています。子狛犬が親狛犬を見上げるしぐさにもふれています。",
+      "basis": "kuden",
+      "refs": [
+       {
+        "title": "狛犬千万無量「全国狛犬図鑑 静岡県」(2025/12/27更新)37〜39頁",
+        "url": ""
+       }
+      ]
+     },
+     {
+      "text": "富士山本宮浅間大社は、全国に約1,300社あるとされる浅間神社の総本宮です。806年(大同元年)に、富士山により近い山宮浅間神社から今の場所に移ったとされます。いまの社殿は、1604年(慶長9年)に徳川家康の庇護を受けて造営が始まったもので、本殿は二階建ての「浅間造」です。境内の湧玉池は、富士山の伏流水が1日に約20万トン湧き出す池で、国の特別天然記念物です。水源の岩の上には水屋神社があり、富士登山の人たちはこの水で身を清めてから山に入る習わしがあります。",
+      "basis": "source",
+      "refs": [
+       {
+        "title": "静岡県「しずおか文化財ナビ」富士山(富士山本宮浅間大社)",
+        "url": "https://www.pref.shizuoka.jp/kankosports/bunkageijutsu/bunkazai/1002825/1041003/1041889/1004987/1021571.html"
+       },
+       {
+        "title": "静岡県「しずおか文化財ナビ」富士山本宮浅間大社社殿",
+        "url": "https://www.pref.shizuoka.jp/kankosports/bunkageijutsu/bunkazai/1002825/1041003/1041889/1004987/1021542.html"
+       },
+       {
+        "title": "静岡県「水の都ふじのくに水紀行」富士エリア",
+        "url": "https://www.pref.shizuoka.jp/kurashikankyo/shizenkankyo/mizu_miyako/1002389/1012426.html"
+       }
+      ]
+     },
+     {
+      "text": "図録『獅子と狛犬』は、鎌倉時代ごろの岡山・熊野神社の石の獅子が、子獅子を抱き鞠を押さえる姿をしていると紹介しています。鞠と子獅子を持つ形は、古くからあったようです。",
+      "basis": "source",
+      "refs": [
+       {
+        "title": "MIHO MUSEUM編『獅子と狛犬 神獣が来たはるかな道』(青幻舎・2014年)144・145・248頁",
+        "url": ""
+       }
+      ]
+     }
+    ],
+    "thumb": "images/thumbs/fujihongu-1.jpg?v=2ea5fb3d"
+   }
+  ]
+ },
+ {
+  "id": "subashiri",
+  "name": "東口本宮 冨士浅間神社",
+  "kana": "ひがしぐちほんぐう ふじせんげんじんじゃ",
+  "prefecture": "静岡県",
+  "city": "駿東郡小山町",
+  "lat": 35.3653,
+  "lng": 138.8691,
+  "geoApprox": true,
+  "visited": "",
+  "noteUrl": "",
+  "noteLinks": [],
+  "komainu": [
+   {
+    "id": "subashiri-2",
+    "no": 1,
+    "label": "本殿の右の分社の前",
+    "animal": "komainu",
+    "pos": null,
+    "regionalTypes": [],
+    "pose": "osuwari",
+    "material": "stone",
+    "sculptor": "",
+    "sculptorId": "",
+    "year": null,
+    "donor": "",
+    "history": "",
+    "sources": [],
+    "asukaNote": "苔むして、阿形のほうは崩れかかっています。\n風化のため奉納年など不明。\n\nほっぺの横のくるくる巻き毛がとてもかわいい。\n\n東口本宮 冨士浅間神社は参道が曲がって作られていて、写真を撮ると拝殿が曲がっているように見えちゃってますね。\n\n神社によっては、参道の真ん中は神様の通り道として、人に踏まれないようにわざと鳥居から拝殿までまっすぐ作られていないことがありますが、この神社もそんな一社です。\n\n静かで厳かで、居るだけで御神氣が染み渡ってくるようでした。",
+    "instagramUrl": "",
+    "photos": [
+     {
+      "src": "images/subashiri-2-01.jpg?v=5d40deaa",
+      "kind": "art",
+      "title": "東口本宮 冨士浅間神社",
+      "side": "吽",
+      "cover": true,
+      "icon": true
+     },
+     {
+      "src": "images/subashiri-2-02.jpg?v=8de40a97",
+      "kind": "art",
+      "title": "東口本宮 冨士浅間神社",
+      "side": "阿"
+     },
+     {
+      "src": "images/subashiri-2-03.jpg?v=e77e7dc0",
+      "kind": "record",
+      "caption": "拝殿(参道が曲がっている)"
+     }
+    ],
+    "lore": [
+     {
+      "text": "本殿の右にある分社の前にいる、石造りの1対です。阿形は前脚で玉を押さえています。全体に苔と白っぽい地衣類がつき、崩れかけているところがあります。吽形は胸をふくらませて座り、頬の横に渦巻きの巻き毛を彫っています。台座の文字は風化していて、奉納の年は分かりません。",
+      "basis": "site",
+      "refs": []
+     },
+     {
+      "text": "冨士浅間神社(須走浅間神社)は、富士山の須走口登山道の起点となる神社です。社伝では807年(大同2年)の造営とされ、1707年(宝永4年)の宝永噴火で大きな被害を受けたあと、1718年(享保3年)に再建されました。富士講の信者が多く立ち寄った神社で、33回を一つの区切りとする登拝の記念碑が約70基残っています。世界文化遺産「富士山」の構成資産の一つです。",
+      "basis": "source",
+      "refs": [
+       {
+        "title": "山梨県「『富士山』の構成資産紹介」冨士浅間神社(須走浅間神社)",
+        "url": "https://www.pref.yamanashi.jp/fujisan/kouseishisanshoukai.html"
+       }
+      ]
+     },
+     {
+      "text": "図録『獅子と狛犬』は、獅子は寝るときも目を閉じないと信じられ、尊いものを守る見張りとされてきたと説明しています。その「守る獅子」の役目が、日本の獅子・狛犬にも受け継がれています。",
+      "basis": "source",
+      "refs": [
+       {
+        "title": "MIHO MUSEUM編『獅子と狛犬 神獣が来たはるかな道』(青幻舎・2014年)28頁",
+        "url": ""
+       }
+      ]
+     }
+    ],
+    "thumb": "images/thumbs/subashiri-2.jpg?v=553c595e"
+   }
+  ]
+ },
+ {
+  "id": "kawaguchi",
+  "name": "河口浅間神社",
+  "kana": "かわぐちあさまじんじゃ",
+  "prefecture": "山梨県",
+  "city": "南都留郡富士河口湖町",
+  "lat": 35.5198,
+  "lng": 138.7606,
+  "geoApprox": true,
+  "visited": "",
+  "noteUrl": "",
+  "noteLinks": [],
+  "komainu": [
+   {
+    "id": "kawaguchi-1",
+    "no": 1,
+    "label": "拝殿前・左右",
+    "animal": "komainu",
+    "pos": null,
+    "regionalTypes": [],
+    "pose": "osuwari",
+    "material": "stone",
+    "sculptor": "",
+    "sculptorId": "",
+    "year": null,
+    "donor": "",
+    "history": "",
+    "sources": [],
+    "asukaNote": "顔立ちは優しいのに、目つきがキリッとした狛犬さん。垂れ耳がかわいいですね。\n\n河口浅間神社は両柱(ふたはしら)杉をはじめとした七本杉が有名ですが、境内の木々がもれなく美しく、また「磐座」とは書かれていないもののエネルギーの高い磐がたくさんあるのも見どころです。",
+    "instagramUrl": "",
+    "photos": [
+     {
+      "src": "images/kawaguchi-1-01.jpg?v=b9768a74",
+      "kind": "art",
+      "title": "河口浅間神社",
+      "side": "阿",
+      "cover": true,
+      "icon": true
+     },
+     {
+      "src": "images/kawaguchi-1-02.jpg?v=357c1ab0",
+      "kind": "art",
+      "title": "河口浅間神社",
+      "side": "吽"
+     },
+     {
+      "src": "images/kawaguchi-1-03.jpg?v=bcaecf28",
+      "kind": "record",
+      "caption": "拝殿"
+     },
+     {
+      "src": "images/kawaguchi-1-04.jpg?v=54447851",
+      "kind": "record",
+      "caption": "境内の社"
+     },
+     {
+      "src": "images/kawaguchi-1-05.jpg?v=d63a1f3a",
+      "kind": "record",
+      "caption": "石段と随神門"
+     },
+     {
+      "src": "images/kawaguchi-1-06.jpg?v=356e1f8b",
+      "kind": "record",
+      "caption": "七本杉"
+     }
+    ],
+    "lore": [
+     {
+      "text": "拝殿前の左右にいる、石造りの1対です。耳は垂れ、顔のまわりや胸に毛並みを彫っています。吽形は前脚で玉を押さえています。阿形の前脚の下にも何かが彫られていますが、風化していて何かは分かりません。どちらも縁が花びらのように波打つ丸い台座の上に座り、全体に白っぽい地衣類がついています。",
+      "basis": "site",
+      "refs": []
+     },
+     {
+      "text": "河口浅間神社は、864年(貞観6年)の富士山の大噴火を鎮めるために建てられたと伝わる神社です。平安時代の歴史書『日本三代実録』に、噴火のあと甲斐国八代郡に浅間明神をまつったと記されていて、この神社のことと考えられています。溶岩流のすぐ先にあり、河口湖をはさんで富士山と向き合っています。境内の七本杉は山梨県の天然記念物で、いちばん大きなものは高さ47m以上といわれます。「河口稚児の舞」は山梨県の無形文化財です。世界文化遺産「富士山」の構成資産の一つです。",
+      "basis": "source",
+      "refs": [
+       {
+        "title": "やまなし観光推進機構「河口浅間神社」",
+        "url": "https://www.yamanashi-kankou.jp/rekitabi/jisha/spot/095.html"
+       },
+       {
+        "title": "国土交通省 観光庁 多言語解説文「河口浅間神社」",
+        "url": "https://www.mlit.go.jp/tagengo-db/R2-00109.html"
+       }
+      ]
+     },
+     {
+      "text": "図録『獅子と狛犬』は、巻き毛のたてがみをもち、胸を張って座る獅子の姿は、盛唐の獅子にさかのぼると説明しています。",
+      "basis": "source",
+      "refs": [
+       {
+        "title": "MIHO MUSEUM編『獅子と狛犬 神獣が来たはるかな道』(青幻舎・2014年)90・91頁",
+        "url": ""
+       }
+      ]
+     }
+    ],
+    "thumb": "images/thumbs/kawaguchi-1.jpg?v=9e1c7e24"
+   }
+  ]
  }
 ]

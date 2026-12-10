@@ -55,15 +55,15 @@
 | A036 | A025-A048.jpg | 未使用 |
 | A037 | A025-A048.jpg | 未使用 |
 | A038 | A025-A048.jpg | 未使用 |
-| A039 | A025-A048.jpg | 未使用 |
+| A039 | A025-A048.jpg | 未使用(12/10 富士塚の案T1で見せた→ストックに戻す) |
 | A040 | A025-A048.jpg | 未使用 |
 | A041 | A025-A048.jpg | 未使用 |
-| A042 | A025-A048.jpg | 未使用 |
+| A042 | A025-A048.jpg | 見送り(12/10 分社の前E1：似たデザインを扱ったことがある・余白が多すぎ) |
 | A043 | A025-A048.jpg | 未使用 |
 | A044 | A025-A048.jpg | 未使用 |
 | A045 | A025-A048.jpg | 未使用 |
 | A046 | A025-A048.jpg | 未使用 |
-| A047 | A025-A048.jpg | 未使用 |
+| A047 | A025-A048.jpg | 候補(12/10 浅間大社に使う案 FT・あすかさん確認中) |
 | A048 | A025-A048.jpg | 未使用 |
 | A049 | A049-A072.jpg | 未使用 |
 | A050 | A049-A072.jpg | 未使用 |
@@ -951,7 +951,7 @@
 | C010 | C001-C024.jpg | https://template.canva.com/EAHJayiaM9Y/1/0/1131w-nyDji9lDj5M.jpg | 見送り(12/7・写真全面＋上の誌名の型が続いたため) |
 | C011 | C001-C024.jpg | https://template.canva.com/EAD-4izWwhk/1/0/1236w-6IhLQ8qNBEI.jpg | 未使用 |
 | C012 | C001-C024.jpg | https://template.canva.com/EAD-sa3Ebs0/1/0/1236w-05PTEzY6hd4.jpg | 未使用 |
-| C013 | C001-C024.jpg | https://template.canva.com/EAE6dEuixMo/1/0/1236w-eRxA4t11nW4.jpg | 未使用 |
+| C013 | C001-C024.jpg | https://template.canva.com/EAE6dEuixMo/1/0/1236w-eRxA4t11nW4.jpg | 使わない(12/10 あすかさん「使用したくないデザイン」河口K1) |
 | C014 | C001-C024.jpg | https://template.canva.com/EAD-_3eU9hY/1/0/1236w-np074f2Tyj4.jpg | 未使用 |
 | C015 | C001-C024.jpg | https://template.canva.com/EAD-nm7yB2Y/1/0/1236w-l36uPw4pZ_o.jpg | 未使用 |
 | C016 | C001-C024.jpg | https://template.canva.com/EAD-7l5fQ-o/1/0/1236w-_tVjonjC1w0.jpg | 未使用 |
@@ -965,7 +965,7 @@
 | C024 | C001-C024.jpg | https://template.canva.com/EAD_GCoOqIs/1/0/1236w-XcVPwgYfL2k.jpg | 未使用 |
 | C025 | C025-C048.jpg | https://template.canva.com/EAD-oNGT4UI/1/0/1236w-UCu31QU33Lw.jpg | 未使用 |
 | C026 | C025-C048.jpg | https://template.canva.com/EAD-4nHuy9c/1/0/1236w-YJUPqlpA2lo.jpg | 未使用 |
-| C027 | C025-C048.jpg | https://template.canva.com/EADkgGl5-Mo/1/0/1131w-g4-lLXglUiE.jpg | 未使用 |
+| C027 | C025-C048.jpg | https://template.canva.com/EADkgGl5-Mo/1/0/1131w-g4-lLXglUiE.jpg | 使わない(12/10 あすかさん「使用したくないデザイン」河口K2) |
 | C028 | C025-C048.jpg | https://template.canva.com/EAGyiYDahGo/1/0/1131w-V5RpAbQ4oc0.jpg | 未使用 |
 | C029 | C025-C048.jpg | https://template.canva.com/EAD_AGugH9o/1/0/1236w-DsXDfxr_kHE.jpg | 未使用 |
 | C030 | C025-C048.jpg | https://template.canva.com/EAFwWzBPdl4/2/0/1131w-NCbGqPWL-m0.jpg | 未使用 |
@@ -974,7 +974,7 @@
 | C033 | C025-C048.jpg | https://template.canva.com/EAD_Eg3VVl4/1/0/1236w-Yd_HhfPmDzg.jpg | 未使用 |
 | C034 | C025-C048.jpg | https://template.canva.com/EAD-s98Tr3I/1/0/1236w-G7q-tIBlaoA.jpg | 未使用 |
 | C035 | C025-C048.jpg | https://template.canva.com/EAD_FsHV-uM/1/0/1236w-KozmX-vKPe4.jpg | 未使用 |
-| C036 | C025-C048.jpg | https://template.canva.com/EAGyiDvZZ1o/1/0/1131w-wTwVRV0srpc.jpg | 未使用 |
+| C036 | C025-C048.jpg | https://template.canva.com/EAGyiDvZZ1o/1/0/1131w-wTwVRV0srpc.jpg | 候補(12/10 河口浅間神社に使う案 KF・あすかさん確認中。吹き出しは顔にかけない) |
 | C037 | C025-C048.jpg | https://template.canva.com/EAD-5yNbvlQ/1/0/1236w-222CA7O5xz0.jpg | 未使用 |
 | C038 | C025-C048.jpg | https://template.canva.com/EAD-5_3BMEs/1/0/1236w-W-q87858HII.jpg | 未使用 |
 | C039 | C025-C048.jpg | https://template.canva.com/EAE6b33sqSw/1/0/1236w-uODnkNaTBmk.jpg | 未使用 |
@@ -1202,7 +1202,7 @@
 | M017 | list.html | hello20241 | https://image1.shopserve.jp/434-magazineworld.com/pic-labo/llimg/hello20241.jpg?t=20240201080436 | 未使用 |
 | M018 | list.html | Ranger_Rick_20253 | https://image1.shopserve.jp/434-magazineworld.com/pic-labo/llimg/Ranger_Rick_20253.png?t=20250515125341 | 未使用 |
 | M019 | list.html | Ranger_Ricj_jr202505 | https://image1.shopserve.jp/434-magazineworld.com/pic-labo/llimg/Ranger_Ricj_jr202505.png?t=20250515125311 | 未使用 |
-| M020 | list.html | NGK241 | https://image1.shopserve.jp/434-magazineworld.com/pic-labo/llimg/NGK241.jpg?t=20240221095207 | 未使用 |
+| M020 | list.html | NGK241 | https://image1.shopserve.jp/434-magazineworld.com/pic-labo/llimg/NGK241.jpg?t=20240221095207 | 使用：東口本宮冨士浅間神社 分社の前 subashiri-2(12/10 あすかさん採用) |
 | M021 | list.html | Ladybug20244 | https://image1.shopserve.jp/434-magazineworld.com/pic-labo/llimg/Ladybug20244.jpg?t=20240423060622 | 未使用 |
 | M022 | list.html | Highfive25 | https://image1.shopserve.jp/434-magazineworld.com/pic-labo/llimg/Highfive25.png?t=20250725071554 | 未使用 |
 | M023 | list.html | spider20205 | https://image1.shopserve.jp/434-magazineworld.com/pic-labo/llimg/spider20205.JPG?t=20201129103515 | 未使用 |
@@ -1211,7 +1211,7 @@
 | M026 | list.html | smithsonian20263 | https://image1.shopserve.jp/434-magazineworld.com/pic-labo/llimg/smithsonian20263.png?t=20251230070931 | 未使用 |
 | M027 | list.html | discover2501 | https://image1.shopserve.jp/434-magazineworld.com/pic-labo/llimg/discover2501.png?t=20250123110015 | 未使用 |
 | M028 | list.html | TIme202404 | https://image1.shopserve.jp/434-magazineworld.com/pic-labo/llimg/TIme202404.jpg?t=20240518055238 | 未使用 |
-| M029 | list.html | RDL2023 | https://image1.shopserve.jp/434-magazineworld.com/pic-labo/llimg/RDL2023.jpg?t=20230824023713 | 未使用 |
+| M029 | list.html | RDL2023 | https://image1.shopserve.jp/434-magazineworld.com/pic-labo/llimg/RDL2023.jpg?t=20230824023713 | 未使用(12/10 浅間大社の案F2で見せた→ストックに戻す) |
 | M030 | list.html | Prevention2301 | https://image1.shopserve.jp/434-magazineworld.com/pic-labo/llimg/Prevention2301.jpg?t=20230420073830 | 未使用 |
 | M031 | list.html | AC20231 | https://image1.shopserve.jp/434-magazineworld.com/pic-labo/llimg/AC20231.jpg?t=20230120113213 | 未使用 |
 | M032 | list.html | flyigmagazine2021 | https://image1.shopserve.jp/434-magazineworld.com/pic-labo/llimg/flyigmagazine2021.JPG?t=20210922120418 | 未使用 |

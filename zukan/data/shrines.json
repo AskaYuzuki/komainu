@@ -10959,8 +10959,102 @@
   "noteLinks": [],
   "komainu": [
    {
-    "id": "subashiri-2",
+    "id": "subashiri-1",
     "no": 1,
+    "label": "富士塚・親子(獅子の子落とし)",
+    "animal": "komainu",
+    "pos": null,
+    "regionalTypes": [],
+    "pose": "other",
+    "material": "stone",
+    "sculptor": "",
+    "sculptorId": "",
+    "year": null,
+    "donor": "",
+    "history": "",
+    "sources": [],
+    "asukaNote": "「獅子の子落とし」の故事にならって、溶岩の富士塚に親狛犬と子狛犬が配置されています。\n\n“溶岩”ってところが、富士山っぽいですね。",
+    "instagramUrl": "",
+    "photos": [
+     {
+      "src": "images/subashiri-1-01.jpg?v=fb26ecdb",
+      "kind": "art",
+      "title": "東口本宮 冨士浅間神社",
+      "side": "阿",
+      "caption": "親と子",
+      "cover": true,
+      "icon": true
+     },
+     {
+      "src": "images/subashiri-1-02.jpg?v=1aa39124",
+      "kind": "art",
+      "title": "東口本宮 冨士浅間神社",
+      "side": "阿",
+      "caption": "親と子"
+     },
+     {
+      "src": "images/subashiri-1-03.jpg?v=a5e1e93d",
+      "kind": "art",
+      "title": "東口本宮 冨士浅間神社",
+      "side": "阿",
+      "caption": "親と子"
+     },
+     {
+      "src": "images/subashiri-1-04.jpg?v=73975166",
+      "kind": "art",
+      "title": "東口本宮 冨士浅間神社",
+      "side": "阿"
+     },
+     {
+      "src": "images/subashiri-1-05.jpg?v=33ce0538",
+      "kind": "art",
+      "title": "東口本宮 冨士浅間神社",
+      "side": "阿"
+     },
+     {
+      "src": "images/subashiri-1-06.jpg?v=f25d5522",
+      "kind": "art",
+      "title": "東口本宮 冨士浅間神社",
+      "side": "吽"
+     }
+    ],
+    "lore": [
+     {
+      "text": "溶岩を積んだ富士塚の上に、親の狛犬が立っています。口を大きく開けた阿形は、口の中と目を赤く塗り、下の斜面には子狛犬がいます。口を閉じた吽形も溶岩の上に四つ足で立ち、目と口の線を赤く塗っています。",
+      "basis": "site",
+      "refs": []
+     },
+     {
+      "text": "「獅子の子落とし」は、獅子はわが子を深い谷に突き落とし、はい上がってきた子だけを育てる、という言い伝えです。親が上で待ち、子が下から登ってくる形で、その話を表しています。",
+      "basis": "site",
+      "refs": []
+     },
+     {
+      "text": "冨士浅間神社(須走浅間神社)は、富士山の須走口登山道の起点となる神社です。社伝では807年(大同2年)の造営とされ、1707年(宝永4年)の宝永噴火で大きな被害を受けたあと、1718年(享保3年)に再建されました。富士講の信者が多く立ち寄った神社で、33回を一つの区切りとする登拝の記念碑が約70基残っています。世界文化遺産「富士山」の構成資産の一つです。",
+      "basis": "source",
+      "refs": [
+       {
+        "title": "山梨県「『富士山』の構成資産紹介」冨士浅間神社(須走浅間神社)",
+        "url": "https://www.pref.yamanashi.jp/fujisan/kouseishisanshoukai.html"
+       }
+      ]
+     },
+     {
+      "text": "図録『獅子と狛犬』は、鎌倉時代ごろの岡山・熊野神社の石の獅子が、子獅子を抱いた姿をしていると紹介しています。親と子の獅子を一緒に表す形は、古くからあったようです。",
+      "basis": "source",
+      "refs": [
+       {
+        "title": "MIHO MUSEUM編『獅子と狛犬 神獣が来たはるかな道』(青幻舎・2014年)144・145・248頁",
+        "url": ""
+       }
+      ]
+     }
+    ],
+    "thumb": "images/thumbs/subashiri-1.jpg?v=9f26c89c"
+   },
+   {
+    "id": "subashiri-2",
+    "no": 2,
     "label": "本殿の右の分社の前",
     "animal": "komainu",
     "pos": null,

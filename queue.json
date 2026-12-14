@@ -502,6 +502,24 @@
    "note": "12/10 あすかさん表紙OK。列は日枝神社のあと(司令官)"
   },
   {
+   "id": "kawaguchi-1",
+   "folder": "kawaguchi",
+   "files": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg",
+    "06.jpg",
+    "07.jpg",
+    "08.jpg"
+   ],
+   "dir": "17d_kawaguchi",
+   "follow": "kawaguchi.asamajinja",
+   "location": "河口浅間神社",
+   "note": "12/10 あすかさん表紙OK。列は日枝神社のあと(司令官)"
+  },
+  {
    "id": "chui-1",
    "folder": "chui",
    "files": [
@@ -728,24 +746,6 @@
     "14.png"
    ],
    "dir": "30_tsuriishi"
-  },
-  {
-   "id": "kawaguchi-1",
-   "folder": "kawaguchi",
-   "files": [
-    "01.jpg",
-    "02.jpg",
-    "03.jpg",
-    "04.jpg",
-    "05.jpg",
-    "06.jpg",
-    "07.jpg",
-    "08.jpg"
-   ],
-   "dir": "17d_kawaguchi",
-   "follow": "kawaguchi.asamajinja",
-   "location": "河口浅間神社",
-   "note": "12/10 あすかさん表紙OK。列は日枝神社のあと(司令官)"
   }
  ],
  "posted": []

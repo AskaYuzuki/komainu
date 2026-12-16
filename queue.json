@@ -746,6 +746,20 @@
     "14.png"
    ],
    "dir": "30_tsuriishi"
+  },
+  {
+   "id": "kunozan-1",
+   "folder": "kunozan",
+   "files": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg"
+   ],
+   "dir": "31_kunozan",
+   "follow": "kunozantoshogu.official",
+   "location": "久能山東照宮",
+   "note": "12/14 あすかさん感想。12/16 図鑑の表紙のまま・列の最後(§21)"
   }
  ],
  "posted": []

@@ -1197,7 +1197,7 @@
 | M012 | list.html | elle_decor2018 | https://image1.shopserve.jp/434-magazineworld.com/pic-labo/llimg/elle_decor2018.JPG?t=20180426000442 | 見送り(12/7・写真全面＋上の誌名の型が続いたため) |
 | M013 | list.html | Vogue20255 | https://image1.shopserve.jp/434-magazineworld.com/pic-labo/llimg/Vogue20255.png?t=20250515081748 | 未使用(12/7 B案に使ったが不採用。あすかさん「型は別の回に使ってよい。切り抜きが甘いので、次は丁寧に切り抜く」) |
 | M014 | list.html | Cosmopolitan_2024 | https://image1.shopserve.jp/434-magazineworld.com/pic-labo/llimg/Cosmopolitan_2024.jpg?t=20240419074643 | 未使用 |
-| M015 | list.html | US_2018_8 | https://image1.shopserve.jp/434-magazineworld.com/pic-labo/llimg/US_2018_8.JPG?t=20180801103001 | 未使用 |
+| M015 | list.html | US_2018_8 | https://image1.shopserve.jp/434-magazineworld.com/pic-labo/llimg/US_2018_8.JPG?t=20180801103001 | 使用(sakunado・12/29) |
 | M016 | list.html | babybug241 | https://image1.shopserve.jp/434-magazineworld.com/pic-labo/llimg/babybug241.jpg?t=20240223111136 | 未使用 |
 | M017 | list.html | hello20241 | https://image1.shopserve.jp/434-magazineworld.com/pic-labo/llimg/hello20241.jpg?t=20240201080436 | 未使用 |
 | M018 | list.html | Ranger_Rick_20253 | https://image1.shopserve.jp/434-magazineworld.com/pic-labo/llimg/Ranger_Rick_20253.png?t=20250515125341 | 未使用 |

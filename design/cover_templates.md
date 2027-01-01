@@ -170,3 +170,8 @@ URL：1ページ目 https://www.434-magazineworld.com/SHOP/357704/list.html ／2
 - 新しい型なし(この回もテンプレートの画像を見られなかった。WebFetch で読めたのは magazine(234点)・magazine/fashion(259点)の最初の約70点の題名だけで、並べ替えは「最適な」のまま。Claude in Chrome はこの回つながらず、作業環境のブラウザは Adobe 側で Access Denied)
 - 題名から、次に画像で確かめたいもの(見ていないので型にはしない)：90s Inspired Magazine Cover A4(ピンク・黄・青・橙の4色違い)／Orange Glitchy Photographic Magazine Layout／Dark Shade Magazine Cover Page／Grey Editorial Still Life Gardening Magazine A4／Lilac Poppy Flowers Gardening Magazine A4／Blue And Green Outer Space Cover Magazine／黒色のアートと旅の雑誌／Brown And Gold Indian Architecture Magazine
 - 3回続けて(11/15・12/1・12/15)画像を見られていない。あすかさんのパソコンで Chrome を開いた状態のときに回すか、定例タスクを「このパソコンが必要」にする必要がある
+
+## 2027-01-01 Adobe Express から学んだ型
+- 新しい型なし(この回もテンプレートの画像を見られなかった。WebFetch で読めたのは magazine(257点・12/15 は234点)・magazine/fashion の最初の約70点の題名だけで、並べ替えは「最適な」のまま。Claude in Chrome のツールがこの回の作業環境になく、開けなかった)
+- 12/15 の控えになかった題名(見ていないので型にはしない)：Cream Alumni Magazine／Black Science Magazine／Purple Poetry Magazine／Brown Natural Cooking Magazine／Cream Archeology Magazine／Purple Flowers English Garden Magazine A4／Red & Cream Outdoor Escapes Magazine A4／Orange And Yellow Interior Magazine Cover
+- 4回続けて(11/15・12/1・12/15・1/1)画像を見られていない。定例タスクを「このパソコンが必要」にするか、あすかさんのパソコンの Chrome で「最新から最古」に並べ替えて見る必要がある
